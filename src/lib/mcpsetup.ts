@@ -5,7 +5,7 @@
 import type { Connection } from "./greptime";
 import { check, downloadVerified, join, tool, type Step, type Sys } from "./localdb";
 
-export const REPO = "JetSquirrel/GrepDash";
+export const REPO = "NativeShellCloud/GrepDash";
 export const MCP_DOCS = `https://github.com/${REPO}#mcp-server`;
 /** The name assistants list the server under. */
 export const SERVER_NAME = "grepdash";

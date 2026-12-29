@@ -1,7 +1,7 @@
 # GrepDash
 
 An observability workspace for [GreptimeDB](https://github.com/GreptimeTeam/greptimedb), built with
-[NSH](https://nsh.dev) (native UI from TSX) and [nsh-o11y](https://jetsquirrel.github.io/nsh-o11y/) charts.
+[NSH](https://nsh.dev) (native UI from TSX) and [nsh-o11y](https://nativeshellcloud.github.io/nsh-o11y/) charts.
 One codebase runs as a native desktop app (Windows, macOS, Linux) and in the browser.
 
 It covers what the official dashboard ([GreptimeTeam/dashboard](https://github.com/GreptimeTeam/dashboard))

@@ -176,7 +176,7 @@ export function SettingsPage() {
           <SectionTitle title="About" />
           <Text class="text-sm text-foreground">{`GrepDash ${appInfo().version} — an unofficial dashboard for GreptimeDB, built with NSH and nsh-o11y.`}</Text>
           <View class="flex-row" style={{ gap: 8 }}>
-            <Button label="Source" icon="external" variant="ghost" size="sm" onPress={() => void openUrl("https://github.com/JetSquirrel/GrepDash")} />
+            <Button label="Source" icon="external" variant="ghost" size="sm" onPress={() => void openUrl("https://github.com/NativeShellCloud/GrepDash")} />
             <Button label="GreptimeDB docs" icon="external" variant="ghost" size="sm" onPress={() => void openUrl("https://docs.greptime.com")} />
           </View>
         </Card>
