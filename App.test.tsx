@@ -970,7 +970,7 @@ test("Settings points AI assistants to the MCP server; without processes, to run
   expect(app.shows("id:mcp-from-source")).toBe(true);
   expect(app.shows("id:mcp-install")).toBe(false);
   await app.press("id:mcp-docs");
-  expect(app.openedUrls()).toContain("https://github.com/JetSquirrel/GrepDash#mcp-server");
+  expect(app.openedUrls()).toContain("https://github.com/NativeShellCloud/GrepDash#mcp-server");
 });
 
 test("the setup banner can be dismissed, and stays away while connected", async () => {
