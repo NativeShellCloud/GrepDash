@@ -13,7 +13,9 @@ const FILE = `interface {
   }
 }
 `;
-const kept = { storage: { "grepdash.interface": JSON.stringify(FILE) }, network: {}, ...size };
+// On the web the interface is kept in storage; a desktop keeps it in a file of its data directory, which a
+// headless test has had since NSH 0.12.
+const kept = { storage: { "grepdash.interface": JSON.stringify(FILE) }, network: {}, platform: "web" as const, ...size };
 type App = Awaited<ReturnType<typeof open>>;
 const selected = (app: App, id: string) => app.accessibility(`id:${id}`)?.selected ?? false;
 

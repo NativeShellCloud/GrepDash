@@ -950,8 +950,9 @@ test("a refused password is not tried again", async () => {
 });
 
 test("with nothing at localhost, points to setting up GreptimeDB; without processes, the ways to run it", async () => {
-  // The headless host keeps no files and runs no programs, as the web build: the card lists the other ways.
-  const app = await open("./App.tsx", { ...size, network: greptime(undefined, { [`GET ${DB}/health`]: { error: "connection refused" } }) });
+  // The web build keeps no files and runs no programs: the card lists the other ways. (A headless test has
+  // had a data directory of its own since NSH 0.12, so it is asked to be the web.)
+  const app = await open("./App.tsx", { ...size, platform: "web", network: greptime(undefined, { [`GET ${DB}/health`]: { error: "connection refused" } }) });
   await app.waitFor("id:no-db-banner");
   expect(app.texts().some((t) => t.startsWith("Nothing answers at http://localhost:4000."))).toBe(true);
   await app.press("id:no-db-setup");
@@ -963,7 +964,7 @@ test("with nothing at localhost, points to setting up GreptimeDB; without proces
 });
 
 test("Settings points AI assistants to the MCP server; without processes, to running it from source", async () => {
-  const app = await open("./App.tsx", { network: greptime(), ...size });
+  const app = await open("./App.tsx", { network: greptime(), platform: "web", ...size });
   await app.press("id:nav-settings");
   await app.waitFor("id:mcp-card");
   expect(app.texts()).toContain("AI ASSISTANTS (MCP)");

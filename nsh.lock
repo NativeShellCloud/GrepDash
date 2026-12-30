@@ -3,10 +3,10 @@
   "packages": [
     {
       "name": "nsh-o11y",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "source": "crates.io",
-      "checksum": "sha256-636bdd58a1e5992988c206e0d0c08a02f82374064c5d0ccbcc9a5595feac40db",
-      "dir": "nsh-o11y/0.5.0",
+      "checksum": "sha256-c3c67dc02996d86148bea3b6d68058695a67e6b844611f667192007be0d07710",
+      "dir": "nsh-o11y/0.6.0",
       "module": "nsh-o11y/native",
       "exports": {
         "nsh-o11y": "src/index.ts"
